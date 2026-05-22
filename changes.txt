@@ -1,0 +1,21 @@
+2024-05-19 - Initial Project Setup
+- Created full Android project structure with Kotlin DSL Gradle build system
+- Set up CameraX integration with ML Kit OCR and barcode scanning
+- Implemented Room database for OCR history with search, tags, favorites
+- Built complete debug logging system with persistent logs, error codes, and ZIP export
+- Created Material Design 3 dark theme with neon glow effects
+- Implemented Camera screen with live preview, capture, flash toggle
+- Built Gallery/import screen with multi-image selection and batch processing
+- Created History screen with search, multi-select delete, favorites
+- Built History Detail screen with tags editing and raw text view
+- Implemented Result screen with confidence bar, barcode chips, block details, copy/share
+- Created Settings screen with export text, clear history, debug logs access
+- Built Debug Logs viewer with level filtering
+- Added text cleanup utility (URL, email, phone detection, formatting)
+- Configured GitHub Actions CI/CD: debug APK on push, release APK on tag/trigger
+- Automated keystore generation/restoration for signed release builds
+- Release APK auto-copied to /apk/ folder with version naming
+- Added share-to-app intent filter support
+- Target Android 10+, ARM64 only, fully offline
+- Added proguard rules, data extraction rules, file provider config
+- Created README, LICENSE, CHANGELOG, .gitignore
